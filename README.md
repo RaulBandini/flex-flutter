@@ -1,17 +1,31 @@
-# receitas_tops
+# Saborê
 
-A new Flutter project.
+Aplicativo Flutter para descobrir receitas usando a API pública [DummyJSON Recipes](https://dummyjson.com/docs/recipes).
 
-## Getting Started
+## Funcionalidades
 
-This project is a starting point for a Flutter application.
+- Lista receitas e imagens recebidas da API.
+- Pesquisa remota por nome, com validação de consulta vazia.
+- Exibe ingredientes, instruções, tempo, porções, avaliação e outras informações disponíveis.
+- Permite adicionar e remover favoritos durante a sessão.
+- Mostra estados de carregamento, erro, nova tentativa e ausência de resultados.
 
-A few resources to get you started if this is your first Flutter project:
+## Organização
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- `lib/models`: modelo e leitura dos dados de receita.
+- `lib/services`: acesso à API e estado dos favoritos.
+- `lib/screens`: exploração, pesquisa, detalhes e favoritos.
+- `lib/widgets`: cartão, imagem e mensagens reutilizáveis.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Dependências e SDK
+
+- Flutter SDK 3.50.1
+- Dart SDK 3.14.0
+- `material_ui: ^1.11.1` para os componentes Material do Flutter.
+
+## Executar
+
+1. Instale o Flutter SDK compatível.
+2. Na pasta do projeto, execute `flutter pub get`.
+3. Inicie um emulador ou conecte um dispositivo Android com acesso à internet.
+4. Execute `flutter run`.
